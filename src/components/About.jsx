@@ -111,9 +111,11 @@ function About() {
             <TabLink href="/#projects" className={styles.primary}>
               {t.projects}
             </TabLink>
+            {/* CV is hidden for now; restore together with the CV tab in Navbar.
             <TabLink href="/#cv" className={styles.secondary}>
               {t.cv}
             </TabLink>
+            */}
           </div>
           <ul className={styles.contacts}>
             {PROFILE_LINKS.map(({ href, label, Icon }) => (
