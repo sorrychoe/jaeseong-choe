@@ -369,25 +369,25 @@ export const projects = [
       // { href: 'https://github.com/heavens-voice-church/heavens-voice-church.github.io', icon: ICON_GITHUB, label: 'GitHub' },
     ],
   },
-  {
-    slug: 'versetype',
-    group: 'web',
-    title: 'VerseType',
-    description: 'A typing web app for memorizing the church’s monthly Bible verse.',
-    keywords: ['TypeScript', 'PWA', 'Web development'],
-    summary: [
-      'A progressive web app for Heaven’s Voice Church members to memorize the monthly Bible verse by typing it out, highlighting mistyped characters in real time and offering a mode that hides the verse text for unassisted practice.',
-      'It works offline after the first load, records daily attendance once a verse is typed correctly in full, and ships a new year of verses every January; it installs to the home screen directly from the browser, with no app store needed.',
-    ],
-    summaryKo: [
-      '하늘소리교회 교인들이 이달의 성경 말씀을 타이핑하며 암송하도록 돕는 PWA입니다. 틀린 글자를 실시간으로 표시하고, 원문을 가리고 연습하는 모드를 지원합니다.',
-      '처음 접속한 뒤에는 오프라인으로도 사용할 수 있으며, 말씀을 끝까지 맞게 입력하면 출석이 기록됩니다. 매년 1월에 한 해 치 말씀이 새로 배포되고, 앱스토어 없이 브라우저에서 바로 홈 화면에 설치할 수 있습니다.',
-    ],
-    links: [
-      { href: 'https://www.heavensvoicechurch.com/VerseType/', icon: ICON_CHROME, label: 'Website' },
-      { href: 'https://github.com/sorrychoe/VerseType', icon: ICON_GITHUB, label: 'GitHub' },
-    ],
-  },
+  // {
+  //   slug: 'versetype',
+  //   group: 'web',
+  //   title: 'VerseType',
+  //   description: 'A typing web app for memorizing the church’s monthly Bible verse.',
+  //   keywords: ['TypeScript', 'PWA', 'Web development'],
+  //   summary: [
+  //     'A progressive web app for Heaven’s Voice Church members to memorize the monthly Bible verse by typing it out, highlighting mistyped characters in real time and offering a mode that hides the verse text for unassisted practice.',
+  //     'It works offline after the first load, records daily attendance once a verse is typed correctly in full, and ships a new year of verses every January; it installs to the home screen directly from the browser, with no app store needed.',
+  //   ],
+  //   summaryKo: [
+  //     '하늘소리교회 교인들이 이달의 성경 말씀을 타이핑하며 암송하도록 돕는 PWA입니다. 틀린 글자를 실시간으로 표시하고, 원문을 가리고 연습하는 모드를 지원합니다.',
+  //     '처음 접속한 뒤에는 오프라인으로도 사용할 수 있으며, 말씀을 끝까지 맞게 입력하면 출석이 기록됩니다. 매년 1월에 한 해 치 말씀이 새로 배포되고, 앱스토어 없이 브라우저에서 바로 홈 화면에 설치할 수 있습니다.',
+  //   ],
+  //   links: [
+  //     { href: 'https://www.heavensvoicechurch.com/VerseType/', icon: ICON_CHROME, label: 'Website' },
+  //     { href: 'https://github.com/sorrychoe/VerseType', icon: ICON_GITHUB, label: 'GitHub' },
+  //   ],
+  // },
   {
     slug: 'bible-ai',
     group: 'ai',
