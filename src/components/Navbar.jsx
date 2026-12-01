@@ -7,7 +7,7 @@ const TABS = [
   { id: 'about', label: 'About' },
   { id: 'projects', label: 'Projects' },
   { id: 'research', label: 'Research' },
-  { id: 'cv', label: 'CV' },
+  // { id: 'cv', label: 'CV' },
 ];
 
 // next/link changes the hash with pushState, which doesn't fire hashchange;
