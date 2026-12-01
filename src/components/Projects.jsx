@@ -8,6 +8,7 @@ const GROUPS = [
   { id: 'oss', title: 'Open-Source Libraries' },
   { id: 'ai', title: 'AI & Automation' },
   { id: 'web', title: 'Webpage' },
+  { id: 'study', title: 'Study' },
 ];
 
 function Projects() {

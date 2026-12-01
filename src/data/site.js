@@ -500,4 +500,40 @@ export const projects = [
       { href: 'https://github.com/sorrychoe/slack-weather-message', icon: ICON_GITHUB, label: 'GitHub' },
     ],
   },
+  {
+    slug: 'topic-modeling-theory',
+    group: 'study',
+    title: 'Topic Modeling Theories',
+    description: 'Notebooks pairing the theory of seven major topic models with runnable code.',
+    keywords: ['Topic modeling', 'Python', 'R', 'Jupyter'],
+    summary: [
+      'A study repository pairing theoretical notes with runnable Jupyter notebooks for seven topic-modeling approaches: Latent Dirichlet Allocation, Dynamic Topic Model, Topics Over Time, Correlated Topic Model, Structural Topic Model, Biterm Topic Model, and BERTopic.',
+      'Each notebook is self-contained and moves from foundational LDA concepts to neural, embedding-based methods. Most are written in Python, while the Structural Topic Model and Topics Over Time notebooks are implemented in R with the stm and topicsovertime packages, and the BERTopic notebook works on Korean text tokenized with MeCab. Every notebook is also mirrored as a plain Python or R script.',
+    ],
+    summaryKo: [
+      '토픽 모델 이론 설명과 실행 가능한 Jupyter 노트북을 함께 정리한 학습 저장소로, 7가지 토픽 모델링 기법(LDA, DTM, ToT, CTM, STM, BTM, BERTopic)을 다룹니다.',
+      '각 노트북은 독립적으로 구성되어 있으며, 기초적인 LDA 개념에서 임베딩 기반 신경망 방법까지 순서대로 다룹니다. 대부분 Python으로 작성했고, STM과 ToT 노트북은 각각 stm과 topicsovertime 패키지를 사용해 R로 구현했으며, BERTopic 노트북은 MeCab으로 형태소 분석한 한국어 텍스트를 다룹니다. 모든 노트북은 Python 또는 R 스크립트로도 함께 제공됩니다.',
+    ],
+    links: [
+      { href: 'https://github.com/sorrychoe/topic-modeling-theory', icon: ICON_GITHUB, label: 'GitHub' },
+    ],
+  },
+  {
+    slug: 'ab-test-theory',
+    group: 'study',
+    title: 'A/B Testing Theories',
+    description: 'Notebooks on the statistics of A/B testing and causal inference, each paired with a key paper.',
+    keywords: ['A/B testing', 'Causal inference', 'Statistics', 'Python', 'Jupyter'],
+    summary: [
+      'A study repository on the statistics behind A/B testing (online controlled experiments) and causal inference beyond randomized experiments. Eleven notebooks follow an experiment’s life cycle — design, validate, monitor, analyze, decide — covering hypothesis testing, power analysis, experiment validity (A/A tests, sample ratio mismatch), sequential testing, multiple testing and false discovery rate, CUPED, the delta method, and Bayesian A/B testing, then turn to quasi-experiments and causal inference for when randomizing is not possible.',
+      'Each notebook pairs the theory from a key paper with a from-scratch Python implementation and a “Theory meets Practice” section on how the method is used and misused in product teams. The notebooks share synthetic datasets with known ground truth — an e-commerce experiment on 40,000 users plus three non-randomized datasets — so each method can be checked against the true effect.',
+    ],
+    summaryKo: [
+      'A/B 테스트(온라인 통제 실험)의 통계와, 무작위 실험이 어려울 때의 인과추론을 정리한 학습 저장소입니다. 11개 노트북이 실험의 생애주기(설계 → 검증 → 모니터링 → 분석 → 의사결정)를 따라 가설검정, 검정력 분석, 실험 타당성(A/A 테스트, 표본 비율 불일치), 순차 검정, 다중 검정과 FDR, CUPED, 델타 방법, 베이지안 A/B 테스트를 다루고, 이어서 준실험과 인과추론을 다룹니다.',
+      '각 노트북은 핵심 논문의 이론, 직접 구현한 Python 코드, 그리고 실제 제품 조직에서 방법이 어떻게 쓰이고 오용되는지를 다루는 “Theory meets Practice” 섹션으로 구성됩니다. 실제 효과를 알고 있는 합성 데이터(4만 명 규모의 이커머스 실험과 비무작위 데이터 3종)를 공유해, 각 방법이 참값을 찾아내는지 확인할 수 있습니다.',
+    ],
+    links: [
+      { href: 'https://github.com/sorrychoe/ab-test-theory', icon: ICON_GITHUB, label: 'GitHub' },
+    ],
+  },
 ];
