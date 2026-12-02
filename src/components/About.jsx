@@ -14,6 +14,7 @@ const COPY = {
     ),
     projects: 'See my projects',
     cv: 'View my CV',
+    blog: 'Read my blog',
     email: 'Email',
     highlights: [
       {
@@ -55,6 +56,7 @@ const COPY = {
     ),
     projects: '프로젝트 보기',
     cv: 'CV 보기',
+    blog: '블로그 보기',
     email: '이메일',
     highlights: [
       {
@@ -111,6 +113,14 @@ function About() {
             <TabLink href="/#projects" className={styles.primary}>
               {t.projects}
             </TabLink>
+            <a
+              href="https://sorrychoe.github.io/blog/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className={styles.secondary}
+            >
+              {t.blog}
+            </a>
             {/* CV is hidden for now; restore together with the CV tab in Navbar.
             <TabLink href="/#cv" className={styles.secondary}>
               {t.cv}
