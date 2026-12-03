@@ -486,15 +486,15 @@ export const projects = [
     slug: 'slack-weather-bot',
     group: 'ai',
     title: 'Slack Weather Bot',
-    description: 'A scheduled Go job that scrapes Naver weather and posts a morning forecast to Slack through GitHub Actions.',
-    keywords: ['Go', 'GitHub Actions', 'Slack webhook', 'Automation'],
+    description: 'A Go Slack bot for weather queries.',
+    keywords: ['Go', 'Slack Events API', 'Cloud Run', 'Socket Mode', 'Automation'],
     summary: [
-      'A small Go program that scrapes the current weather from Naver search with goquery and posts it to a Slack channel through an incoming webhook.',
-      'It runs on a weekday-morning GitHub Actions schedule, starting early to absorb the delays that scheduled runs can have when load peaks on the hour.',
+      'A Slack bot written in Go: type “{area} 날씨” (for example, “영등포구 날씨”) in a channel the bot has been invited to, and it scrapes Naver weather for that area and replies right away — inside the thread if the message was in one, or with the reason when the area cannot be found.',
+      'It runs in one of two modes, picked automatically by whether SLACK_SIGNING_SECRET is set: an HTTP mode for serverless hosting such as Google Cloud Run, which scales to zero between requests and ignores Slack’s retries so each question is answered once, or Socket Mode for an always-on process that needs no public URL. The repository includes Go tests.',
     ],
     summaryKo: [
-      '네이버 검색의 현재 날씨를 goquery로 수집해 Slack 웹훅으로 채널에 보내는 Go 프로그램입니다.',
-      '평일 아침 GitHub Actions 예약 실행으로 동작하며, 정각에 몰리는 예약 실행 지연에 대비해 실행 시각을 앞당겨 두었습니다.',
+      'Go로 만든 Slack 봇입니다. 봇이 초대된 채널에 “{지역명} 날씨”(예: “영등포구 날씨”)를 입력하면 네이버 날씨를 크롤링해 바로 답합니다. 스레드에서 입력하면 해당 스레드에 답하고, 지역을 찾지 못하면 실패 사유를 알려줍니다.',
+      'SLACK_SIGNING_SECRET 설정 여부에 따라 두 가지 방식 중 하나로 자동 실행됩니다. Google Cloud Run 같은 서버리스 환경에 배포하는 HTTP 방식은 요청이 없으면 0대로 축소되고, Slack의 재전송을 무시해 답이 한 번만 갑니다. Socket Mode는 공개 URL 없이 상시 실행되는 프로세스로 동작합니다. 저장소에는 Go 테스트가 포함되어 있습니다.',
     ],
     links: [
       { href: 'https://github.com/sorrychoe/slack-weather-message', icon: ICON_GITHUB, label: 'GitHub' },
