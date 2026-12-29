@@ -5,9 +5,9 @@ import styles from './Navbar.module.css';
 
 const TABS = [
   { id: 'about', label: 'About' },
-  { id: 'projects', label: 'Projects' },
+  { id: 'cv', label: 'CV' },
   { id: 'research', label: 'Research' },
-  // { id: 'cv', label: 'CV' },
+  { id: 'projects', label: 'Projects' },
 ];
 
 // next/link changes the hash with pushState, which doesn't fire hashchange;

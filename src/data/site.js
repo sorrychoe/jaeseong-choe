@@ -8,10 +8,10 @@ export const SITE_URL = (
 ).replace(/\/$/, '');
 
 export const TITLE =
-  'Jaeseong Choe | AX & Data Analytics';
+  'Jaeseong Choe | Computational Social Science & Data Analytics';
 
 export const DESCRIPTION =
-  'Jaeseong Choe (최재성) works at the intersection of AI transformation (AX) and data analytics: building AI and automation tools for real business workflows and measuring their impact.';
+  'Jaeseong Choe (최재성) studies media discourse and public opinion with NLP and topic modeling, and builds open-source research software in R, Julia, and Python.';
 
 
 // Research interests as listed on the CV, surfaced in the About section.
@@ -152,12 +152,11 @@ export const conferences = [
     year: 2026,
     venue: 'Autumn Conference of the Korean Association for Broadcasting & Telecommunication Studies',
     links: [
-      // TODO: uncomment once the conference uploads it to DBpia.
-      // {
-      //   href: 'https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE...',
-      //   icon: ICON_BOOKSTACK,
-      //   label: 'DBpia',
-      // },
+      {
+        href: 'https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE13072447',
+        icon: ICON_BOOKSTACK,
+        label: 'DBpia',
+      },
     ],
   },
   {
@@ -234,6 +233,36 @@ export const projects = [
       },
       {
         href: 'https://github.com/sorrychoe/topicsovertime',
+        icon: ICON_GITHUB,
+        label: 'GitHub',
+      },
+    ],
+  },
+  {
+    slug: 'semantictopics-jl',
+    group: 'oss',
+    title: 'SemanticTopics.jl',
+    description: 'A pure-Julia package for topic modeling with document embeddings, following the BERTopic approach.',
+    keywords: ['Julia', 'Topic modeling', 'BERTopic', 'Document embeddings', 'Open source'],
+    summary: [
+      'A topic-modeling package written in pure Julia. Following BERTopic (Grootendorst, 2022), it reduces document embeddings with UMAP, clusters them with HDBSCAN or k-means, and describes each cluster by its c-TF-IDF words. Users supply the words and embeddings, so any tokenizer and embedding model works, including KiwiKorean.jl for Korean text.',
+      'It also merges similar topics, reassigns outliers, finds representative documents, and tracks topics over time. Given the same embeddings and words, its results are about the same as Python’s BERTopic on 20 Newsgroups (18,846 posts) in cluster purity, topic coherence, and topic diversity.',
+      'Submitted to the Julia General registry and awaiting merge.',
+    ],
+    summaryKo: [
+      '순수 Julia로 구현한 문서 임베딩 기반 토픽 모델링 패키지입니다. BERTopic(Grootendorst, 2022)의 방식을 따라 UMAP으로 임베딩 차원을 줄이고, HDBSCAN 또는 k-means로 군집화한 뒤, c-TF-IDF로 각 군집의 주요 단어를 뽑습니다. 단어와 임베딩을 사용자가 직접 넣는 구조라 어떤 토크나이저와 임베딩 모델이든 쓸 수 있으며, 한국어에는 KiwiKorean.jl을 함께 사용할 수 있습니다.',
+      '비슷한 토픽 병합, 이상치 재배정, 대표 문서 추출, 시간에 따른 토픽 추이 분석도 지원합니다. 같은 임베딩과 단어를 넣어 20 Newsgroups(18,846건)로 비교한 결과, 군집 순도, 토픽 일관성, 토픽 다양성이 Python BERTopic과 비슷한 수준이었습니다.',
+      'Julia 공식 레지스트리(General)에 등록을 신청해 병합을 기다리고 있습니다.',
+    ],
+    links: [
+      // TODO: uncomment once registered.
+      // {
+      //   href: 'https://platform.juliahub.com/ui/Packages/General/SemanticTopics',
+      //   icon: 'https://cdn.simpleicons.org/julia/FFFFFF',
+      //   label: 'JuliaHub',
+      // },
+      {
+        href: 'https://github.com/sorrychoe/SemanticTopics.jl',
         icon: ICON_GITHUB,
         label: 'GitHub',
       },
@@ -331,47 +360,9 @@ export const projects = [
       },
     ],
   },
-  { 
-    slug: 'shop-nanda',
-    group: 'web',
-    title: 'ShopNanda Website',
-    description: 'The official website for the ShopNanda online shopping mall.',
-    keywords: ['Astro', 'Web development', 'SEO'],
-    summary: [
-      'The official website for the ShopNanda online shopping mall, built as a static site with Astro.',
-      'Built on request for the store; I handle the entire project on my own — planning, development, SEO, and ongoing operation.',
-    ],
-    summaryKo: [
-      '샵난다 온라인 쇼핑몰의 공식 웹사이트입니다. Astro로 구축한 정적 사이트이며 shopnanda.com에 배포되어 있습니다.',
-      '고객사 요청으로 제작했으며, 기획부터 개발, SEO, 운영까지 1인으로 담당하고 있습니다.',
-    ],
-    links: [
-      { href: 'https://www.shopnanda.com/', icon: ICON_CHROME, label: 'Website' },
-      // { href: 'https://github.com/passion-story/shop-nanda', icon: ICON_GITHUB, label: 'GitHub' },
-    ],
-  },
-  {
-    slug: 'heavens-voice-church',
-    group: 'web',
-    title: 'Heaven’s Voice Church Website',
-    description: 'The official website for Heaven’s Voice Church.',
-    keywords: ['React', 'TypeScript', 'Web development', 'SEO'],
-    summary: [
-      'The official website for Heaven’s Voice Church, a congregation of the Korean Gospel Church, built with React, TypeScript, Vite, and Tailwind CSS.',
-      'Built on request from the church; I handle the entire project on my own — planning, development, SEO, and ongoing operation.',
-    ],
-    summaryKo: [
-      '기독교대한복음교회 하늘소리교회의 공식 웹사이트입니다. React, TypeScript, Vite, Tailwind CSS로 구축했습니다.',
-      '교회 측 요청으로 제작했으며, 기획부터 개발, SEO, 운영까지 1인으로 담당하고 있습니다.',
-    ],
-    links: [
-      { href: 'https://www.heavensvoicechurch.com/', icon: ICON_CHROME, label: 'Website' },
-      // { href: 'https://github.com/heavens-voice-church/heavens-voice-church.github.io', icon: ICON_GITHUB, label: 'GitHub' },
-    ],
-  },
   // {
   //   slug: 'versetype',
-  //   group: 'web',
+  //   group: 'ai',
   //   title: 'VerseType',
   //   description: 'A typing web app for memorizing the church’s monthly Bible verse.',
   //   keywords: ['TypeScript', 'PWA', 'Web development'],
@@ -403,7 +394,7 @@ export const projects = [
       '저작권 이슈로 인해 소스 코드는 비공개이며, 배포된 Streamlit 앱만 공개합니다.',
     ],
     links: [
-      { href: 'https://bible-ai-sczqrmuesjcfqzcsmjytkf.streamlit.app/', icon: ICON_CHROME, label: 'Website' },
+      { href: 'https://www.heavensvoicechurch.com/bible-ai/', icon: ICON_CHROME, label: 'Website' },
     ],
   },
   {
@@ -424,62 +415,40 @@ export const projects = [
       { href: 'https://github.com/sorrychoe/Creationism_Chatbot', icon: ICON_GITHUB, label: 'GitHub' },
     ],
   },
-    {
-    slug: 'real-estate-predict',
-    group: 'ai',
-    title: 'Real Estate Price Prediction',
-    description: 'Automates housing-price appraisal in Seoul: a CLI tool that combines real-transaction data with public building-registry and Kakao Maps APIs.',
-    keywords: ['Price prediction', 'Real estate', 'Public data API'],
-    summary: [
-      'A command-line program that estimates sale prices for multi-family housing in Seoul’s Hwagok-dong (Gangseo-gu), Gangnam-gu, and Gwanak-gu. Given a lot number, floor, and unit, it returns an estimated price, a price range, a confidence score, and the basis for the estimate as CSV.',
-      'It works out of the box on bundled historical transaction data, and can optionally query Korea’s public building registry and the Kakao Maps API at runtime for building area, completion year, and proximity to subway stations to refine the estimate.',
-    ],
-    summaryKo: [
-      '서울 강서구 화곡동, 강남구, 관악구의 다세대주택 매매 시세를 추정하는 명령행 프로그램입니다. 지번·층·호를 입력하면 추정 시세, 가격 범위, 신뢰도, 산출 근거를 CSV로 반환합니다.',
-      '저장소에 포함된 실거래 수집 자료만으로도 동작하며, API 키가 있으면 건축물대장(면적·준공 연도)과 카카오맵(건물·지하철역 위치)을 실행 중에 조회해 추정치를 보정합니다.',
-    ],
-    links: [
-      {
-        href: 'https://github.com/sorrychoe/real-estate-predict',
-        icon: ICON_GITHUB,
-        label: 'GitHub',
-      },
-    ],
-  },
   {
     slug: 'wordcard',
     group: 'ai',
     title: 'WordCard',
-    description: 'A desktop app that turns sermon summaries into Instagram card news and posts them.',
-    keywords: ['Automation', 'Instagram Graph API'],
+    description: 'A web service that turns church sermons into Instagram card news.',
+    keywords: ['Python', 'Streamlit', 'OpenAI API', 'Instagram API', 'Automation'],
     summary: [
-      'A native desktop app that splits pasted sermon text and Bible verses into a series of 4:5 or 1:1 card images using church templates, then publishes them to the church Instagram account as a carousel.',
-      'Handles Bible book names and abbreviations, Korean line breaking, and automatic font sizing; it works offline for card creation and uses only the official Instagram API when posting, with autosave and crash recovery.',
+      'A web service that turns sermon manuscripts into card news for a church. Users type in a sermon or upload an HWP file, optionally have it summarized with the OpenAI API, and get a set of 4:5 or 1:1 card images in one of three templates. Each card can be edited, downloaded as PNG, or posted directly to the church’s Instagram account.',
+      'It handles Bible book names and abbreviations, Korean line breaking, and duplicate-post prevention. Built with Streamlit and Pillow, it replaces an earlier desktop app, so users on Windows or Mac need only a browser and a shared password.',
     ],
     summaryKo: [
-      '설교 요약과 성경 구절을 붙여넣으면 교회 템플릿에 맞춘 카드뉴스 이미지 여러 장을 만들고, 교회 인스타그램 계정에 캐러셀로 게시하는 네이티브 데스크톱 앱입니다. 4:5 또는 1:1 비율을 지원합니다.',
-      '성경 책명과 약칭 인식, 한글 줄바꿈, 글자 크기 자동 조정을 지원하며, 카드 생성은 오프라인으로 동작하고 게시할 때만 공식 Instagram API를 사용합니다. 자동 저장과 비정상 종료 후 복구 기능이 있습니다.',
+      '설교문을 교회 카드뉴스로 만드는 웹서비스입니다. 설교문을 직접 입력하거나 HWP 파일로 올리고, 필요하면 OpenAI API로 요약한 뒤, 세 가지 템플릿 중 하나로 4:5 또는 1:1 비율의 카드 이미지를 만듭니다. 카드는 한 장씩 편집할 수 있으며, PNG로 내려받거나 교회 인스타그램 계정에 바로 게시할 수 있습니다.',
+      '성경 책명과 약칭 인식, 한글 줄바꿈, 중복 게시 방지를 지원합니다. Streamlit과 Pillow로 개발했으며, 기존 데스크톱 앱을 웹으로 전환해 Windows와 Mac 어디서나 설치 없이 브라우저와 공유 비밀번호만으로 사용할 수 있습니다.',
     ],
     links: [
       { href: 'https://github.com/sorrychoe/WordCard', icon: ICON_GITHUB, label: 'GitHub' },
     ],
   },
   {
-    slug: 'insta-uploader',
+    slug: 'youtube-seller-analysis',
     group: 'ai',
-    title: 'Instagram Uploader',
-    description: 'A desktop app that drafts and publishes shopping-mall Instagram posts.',
-    keywords: ['Python', 'Automation','OpenAI API', 'Instagram Graph API'],
+    title: 'YouTube Seller Finder',
+    description: 'A web app that finds YouTube sellers for a product, ranks them with AI, and manages outreach.',
+    keywords: ['Python', 'Streamlit', 'OpenAI API', 'YouTube Data API', 'Influencer marketing'],
     summary: [
-      'A desktop program that helps a Naver SmartStore seller publish product photos to Instagram: it converts 1 to 10 images to Instagram specifications, generates an editable product description and hashtags with the OpenAI API, and posts through the official Instagram API.',
-      'Built with Python, PySide6, and Pillow, with API keys stored in the Windows Credential Manager, a local SQLite history of past posts, and PyInstaller packaging through GitHub Actions.',
+      'A Streamlit web app for sourcing YouTube sellers to advertise a product. Given a product keyword, it finds channels that have actually posted videos about it, computes indicators such as average views, views per subscriber, past ads, and comments showing purchase intent, and has an OpenAI model read each channel and assign an outreach priority (A, B, C, or exclude) with its reasons. If the AI call fails, rule-based grades take over.',
+      'It covers the whole workflow: shortlisting within a budget, drafting and sending proposal emails, and tracking negotiations and campaign results. Once five or more campaigns are recorded, the scoring weights are recalibrated against actual sales.',
     ],
     summaryKo: [
-      '네이버 스마트스토어 판매자가 자사 제품 사진을 인스타그램에 쉽게 올릴 수 있도록 돕는 데스크톱 프로그램입니다. 사진 1~10장을 인스타 규격으로 변환하고, OpenAI API로 수정 가능한 소개글과 해시태그를 생성하며, 공식 Instagram API로 게시합니다.',
-      'Python, PySide6, Pillow로 개발했습니다. API 키는 Windows 자격 증명 관리자에 저장하고, 과거 게시 내역은 로컬 SQLite에 기록하며, GitHub Actions로 PyInstaller 빌드를 자동화했습니다.',
+      '상품을 광고할 유튜브 셀러를 찾는 Streamlit 웹 앱입니다. 상품 키워드를 넣으면 관련 영상을 실제로 올린 채널을 찾아 평균 조회수, 구독자 대비 조회수, 광고 이력, 구매 의향 댓글 등의 지표를 계산하고, OpenAI 모델이 채널마다 근거를 읽어 섭외 우선순위(A/B/C/제외)와 이유를 제시합니다. AI 호출에 실패하면 규칙 기준 등급으로 대신합니다.',
+      '예산에 맞춘 후보 선정, 제안 메일 작성과 발송, 협상 진행과 캠페인 결과 관리까지 한 흐름으로 처리합니다. 캠페인 결과가 5개 이상 쌓이면 실제 판매 성과에 맞춰 점수 가중치를 보정합니다.',
     ],
     links: [
-      { href: 'https://github.com/sorrychoe/insta-uploader', icon: ICON_GITHUB, label: 'GitHub' },
+      { href: 'https://github.com/sorrychoe/youtube-seller-analysis', icon: ICON_GITHUB, label: 'GitHub' },
     ],
   },
   {

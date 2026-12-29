@@ -9,41 +9,40 @@ const COPY = {
     toggle: '한국어로 보기',
     lead: (
       <>
-        I work where <strong>AI transformation (AX)</strong> meets <strong>data analytics</strong>: I automate work with AI and measure whether it actually delivers results. Experience designing marketing KPIs, forecasting user demand, and analyzing visibility in LLM responses lets me measure, with data, whether a project has really proved useful to the business.
+        My field is <strong>computational social science</strong>: I use natural language processing and topic modeling to analyze media discourse in large text collections such as newspaper articles and YouTube comments. I am especially interested in <strong>political communication</strong> and <strong>media representation</strong>, and have studied mental illness and social stigma, neo-nationalism, and public broadcasting.
       </>
     ),
-    projects: 'See my projects',
     cv: 'View my CV',
     blog: 'Read my blog',
     email: 'Email',
     highlights: [
       {
-        period: 'Now',
-        title: 'AI & Automation',
-        items: [
-          'AI-assisted web development: planning, building, SEO, and running websites for clients on my own',
-          'Knowledge Q&A: retrieval-augmented (RAG) assistants grounded in an organization’s own documents',
-          'Repetitive data work: collection, estimation, and reporting jobs that run on a schedule instead of by hand',
-        ],
-      },
-      {
-        period: 'Before',
-        title: 'Marketing Data Analytics',
-        items: [
-          'Designed a GEO (Generative Engine Optimization) framework for measuring brand visibility in LLM responses',
-          'Built demand-forecasting models that reached 93% accuracy',
-          'Consolidated a three-brand KPI dashboard onto Databricks, cutting maintenance effort by 90%',
-        ],
-      },
-      {
-        period: 'Ongoing',
+        period: 'Research',
         title: 'Computational Social Science',
         items: [
-          'Apply NLP and topic modeling (STM, sBERT, BERTopic) to media discourse and public opinion',
-          'Two articles in KCI-listed journals and four conference presentations',
-          'Maintain open-source packages for text data: topicsovertime, knewsr, KiwiKorean.jl, and pyBigKinds',
+          'Research on mental illness and stigma, neo-nationalism, and public broadcasting in Korean media',
+          'Co-authored two articles in KCI-listed journals and four conference presentations',
+          'Methods: topic modeling (STM, BERTopic), sentence embeddings (sBERT), and clustering',
         ],
         link: { href: '/#research', label: 'Research →' },
+      },
+      {
+        period: 'Software',
+        title: 'Open-Source Research Tools',
+        items: [
+          'Topic modeling: topicsovertime (R) and SemanticTopics.jl (Julia)',
+          'Korean morphological analysis: KiwiKorean.jl (Julia)',
+          'Korean news data: knewsr (R) and pyBigKinds (Python)',
+        ],
+        link: { href: '/#projects', label: 'Projects →' },
+      },
+      {
+        period: 'Experience',
+        title: 'Data Analytics & AI',
+        items: [
+          'Marketing analytics: KPI dashboards, demand forecasting, and brand visibility in LLM responses',
+          'AI: retrieval-augmented (RAG) assistants and workflow automation',
+        ],
       },
     ],
   },
@@ -51,41 +50,40 @@ const COPY = {
     toggle: 'Show in English',
     lead: (
       <>
-        <strong>AX</strong>와 <strong>데이터 분석</strong>이 만나는 포인트에서 일하고 있습니다. AI를 통해 업무를 자동화하고, 그것이 실제로 성과를 내는지 측정합니다. 마케팅 KPI 설계, 유저 수요 예측, LLM Response 속 Visibility 분석과 같은 경험으로 말미암아 프로젝트가 실질적으로 비즈니스에 유용하게 적용됐는지를 데이터로 측정합니다.
+         제 연구 분야는 <strong>전산사회과학</strong>으로, 자연어 처리와 토픽 모델링을 활용해 신문 기사와 유튜브 댓글 같은 대규모 텍스트 속 미디어 담론을 분석합니다. 특히 <strong>정치 커뮤니케이션</strong>과 <strong>미디어 재현</strong>에 관심이 많으며, 지금까지 정신질환과 사회적 낙인, 신민족주의, 공영방송에 관한 담론을 연구해 왔습니다.
       </>
     ),
-    projects: '프로젝트 보기',
     cv: 'CV 보기',
     blog: '블로그 보기',
     email: '이메일',
     highlights: [
       {
-        period: '현재',
-        title: 'AI & Automation',
-        items: [
-          'AI를 활용한 웹 개발: 의뢰받은 웹사이트 기획, 개발, SEO, 운영을 1인으로 담당',
-          '지식 Q&A: 조직이 가진 문서에 근거해 답하는 검색 증강(RAG) 어시스턴트',
-          '데이터 업무 자동화: 사람이 손으로 하던 수집, 추정, 보고 작업을 예약 실행으로 자동화',
-        ],
-      },
-      {
-        period: '이전',
-        title: '마케팅 데이터 분석',
-        items: [
-          'LLM 응답 속 Brand Visibility를 측정하는 GEO(생성형 엔진 최적화) 프레임워크 설계',
-          '정확도 93%의 수요 예측 모델 구축',
-          '3개 브랜드의 KPI 대시보드를 Databricks로 통합해 유지보수 공수 90% 절감',
-        ],
-      },
-      {
-        period: '진행 중',
+        period: '연구',
         title: '전산사회과학',
         items: [
-          'NLP와 토픽 모델링(STM, sBERT, BERTopic)으로 미디어 담론과 여론 분석',
-          'KCI 등재 학술지 논문 2편, 학술대회 발표 4건',
-          '텍스트 데이터 분석용 오픈소스 패키지 개발: topicsovertime, knewsr, KiwiKorean.jl, pyBigKinds',
+          '한국 미디어 속 정신질환과 사회적 낙인, 신민족주의, 공영방송 담론 연구',
+          'KCI 등재 학술지 논문 2편, 학술대회 발표 4건 (공저)',
+          '연구 방법: 토픽 모델링(STM, BERTopic), 문장 임베딩(sBERT), 군집 분석',
         ],
         link: { href: '/#research', label: '연구 보기 →' },
+      },
+      {
+        period: '소프트웨어',
+        title: '연구용 오픈소스 개발',
+        items: [
+          '토픽 모델링: topicsovertime(R), SemanticTopics.jl(Julia)',
+          '한국어 형태소 분석: KiwiKorean.jl(Julia)',
+          '한국어 뉴스 데이터: knewsr(R), pyBigKinds(Python)',
+        ],
+        link: { href: '/#projects', label: '프로젝트 보기 →' },
+      },
+      {
+        period: '경험',
+        title: '데이터 분석과 AI',
+        items: [
+          '마케팅 데이터 분석: KPI 대시보드, 수요 예측, LLM 응답 속 Brand Visibility 측정',
+          'AI: 검색 증강(RAG) 어시스턴트와 업무 자동화',
+        ],
       },
     ],
   },
@@ -110,8 +108,8 @@ function About() {
           <h2 className={styles.greeting} lang="en">Hi, I&apos;m Jaeseong.</h2>
           <p className={styles.lead}>{t.lead}</p>
           <div className={styles.actions}>
-            <TabLink href="/#projects" className={styles.primary}>
-              {t.projects}
+            <TabLink href="/#cv" className={styles.primary}>
+              {t.cv}
             </TabLink>
             <a
               href="https://sorrychoe.github.io/blog/"
@@ -121,11 +119,6 @@ function About() {
             >
               {t.blog}
             </a>
-            {/* CV is hidden for now; restore together with the CV tab in Navbar.
-            <TabLink href="/#cv" className={styles.secondary}>
-              {t.cv}
-            </TabLink>
-            */}
           </div>
           <ul className={styles.contacts}>
             {PROFILE_LINKS.map(({ href, label, Icon }) => (

@@ -6,9 +6,9 @@ import { projects } from '../data/site';
 
 const GROUPS = [
   { id: 'oss', title: 'Open-Source Libraries' },
-  { id: 'ai', title: 'AI & Automation' },
-  { id: 'web', title: 'Webpage' },
   { id: 'study', title: 'Study' },
+  // Hidden for now.
+  // { id: 'ai', title: 'AI & Agent' },
 ];
 
 function Projects() {
