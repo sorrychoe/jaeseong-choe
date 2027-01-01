@@ -46,7 +46,7 @@ function ProjectPage({ project }) {
           <Link href="/#projects" className={styles.back}>
             ← All projects
           </Link>
-          <p className={styles.kicker}>Project</p>
+          <p className={styles.kicker}>{project.role ? `Project · ${project.role}` : 'Project'}</p>
           <h1 className={styles.title}>{project.title}</h1>
           <p className={styles.meta}>{project.description}</p>
           {project.summaryKo ? (

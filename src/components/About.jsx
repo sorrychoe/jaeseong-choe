@@ -30,9 +30,9 @@ const COPY = {
         period: 'Software',
         title: 'Open-Source Research Tools',
         items: [
-          'Topic modeling: topicsovertime (R) and SemanticTopics.jl (Julia)',
           'Korean morphological analysis: KiwiKorean.jl (Julia)',
-          'Korean news data: knewsr (R) and pyBigKinds (Python)',
+          'Topic modeling: topicsovertime (R) and SemanticTopics.jl (Julia)',
+          'Korean news data: pyBigKinds (Python) and knewsr (R)',
         ],
         link: { href: '/#projects', label: 'Projects →' },
       },

@@ -1,40 +1,69 @@
-.grid {
-  display: grid;
-  gap: 2rem;
+.groupTitle {
+  width: 100%;
+  max-width: 56rem;
+  margin: 0 0 1.25rem;
+  font-size: 1.25rem;
 }
 
-@media (min-width: 768px) {
-  .grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
+.subTitle {
+  width: 100%;
+  max-width: 56rem;
+  margin: 0 0 1rem;
+  color: #a78bfa;
+  font-size: 1rem;
 }
 
-@media (min-width: 1024px) {
-  .grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-}
-
-.card {
-  padding: 1.5rem;
+.list {
   display: flex;
   flex-direction: column;
-
-  /* Add transition for hover effect */
-  transition: transform 300ms ease-in-out, box-shadow 300ms ease-in-out, border-color 300ms ease-in-out;
+  gap: 1rem;
+  width: 100%;
+  max-width: 56rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
-.card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 15px 25px -5px rgba(168, 85, 247, 0.2), 0 8px 10px -6px rgba(168, 85, 247, 0.1);
+.list + .groupTitle {
+  margin-top: 3rem;
+}
+
+.list + .subTitle {
+  margin-top: 2rem;
+}
+
+.row {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  background-color: #1f2937;
+  border: 1px solid #374151;
+  border-radius: 0.5rem;
+  transition: border-color 200ms;
+}
+
+.row:hover {
   border-color: #a855f7;
 }
 
+.body {
+  flex-grow: 1;
+  min-width: 0;
+}
+
+.heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
+}
+
 .cardTitle {
-  font-size: 1.25rem;
-  font-weight: 700;
+  margin: 0;
   color: #ffffff;
-  margin-bottom: 0.01rem;
+  font-size: 1.125rem;
+  font-weight: 700;
 }
 
 .titleLink {
@@ -47,15 +76,20 @@
   text-decoration: underline;
 }
 
+.role {
+  padding: 0.125rem 0.5rem;
+  border: 1px solid #a78bfa;
+  border-radius: 0.5rem;
+  color: #c4b5fd;
+  font-size: 0.8125rem;
+}
+
 .cardDescription {
+  margin: 0.75rem 0;
   color: #d1d5db;
-  margin-bottom: 1rem;
-  flex-grow: 1;
 }
 
 .detailLink {
-  display: inline-block;
-  margin-bottom: 1rem;
   color: #a855f7;
   font-weight: 600;
   font-size: 0.9rem;
@@ -68,16 +102,12 @@
 
 .links {
   display: flex;
-  align-items: center;
+  flex-shrink: 0;
+  gap: 1rem;
 }
 
 .link {
   transition: transform 300ms;
-  margin-right: 1rem;
-}
-
-.link:last-child {
-  margin-right: 0;
 }
 
 .link:hover {
@@ -89,12 +119,10 @@
   width: 24px;
 }
 
-.groupTitle {
-  width: 100%;
-  margin: 0 0 1.25rem;
-  font-size: 1.25rem;
-}
-
-.grid + .groupTitle {
-  margin-top: 3rem;
+@media (max-width: 640px) {
+  .row {
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1.25rem;
+  }
 }
