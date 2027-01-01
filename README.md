@@ -4,7 +4,7 @@ Personal portfolio of **Jaeseong Choe (최재성)**. The site presents a short b
 publications, and selected research/engineering projects, each with its own
 detail page.
 
-🔗 **Live:** https://jaeseongchoe.vercel.app
+🔗 **Live:** https://sorrychoe.com
 
 ## Tech Stack
 

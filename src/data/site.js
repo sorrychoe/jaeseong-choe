@@ -4,7 +4,7 @@ import { BsMortarboardFill } from 'react-icons/bs';
 // Single source of truth for site-wide metadata.
 // Override the domain per-environment with NEXT_PUBLIC_SITE_URL.
 export const SITE_URL = (
-  process.env.NEXT_PUBLIC_SITE_URL || 'https://jaeseongchoe.vercel.app'
+  process.env.NEXT_PUBLIC_SITE_URL || 'https://sorrychoe.com'
 ).replace(/\/$/, '');
 
 export const TITLE =
