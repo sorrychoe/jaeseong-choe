@@ -9,7 +9,7 @@ const COPY = {
     toggle: '한국어로 보기',
     lead: (
       <>
-        My field is <strong>computational social science</strong>: I use natural language processing and topic modeling to analyze media discourse in large text collections such as newspaper articles and YouTube comments. I am especially interested in <strong>political communication</strong> and <strong>media representation</strong>, and have studied mental illness and social stigma, neo-nationalism, and public broadcasting.
+        My research fields are <strong>computational social science</strong>, <strong>computational discourse analysis</strong>, <strong>political communication</strong>, and <strong>media representation</strong>. I use natural language processing and topic modeling to analyze media discourse in large text collections such as newspaper articles and YouTube comments, and have studied mental illness and social stigma, neo-nationalism, and public broadcasting.
       </>
     ),
     cv: 'View my CV',
@@ -30,9 +30,9 @@ const COPY = {
         period: 'Software',
         title: 'Open-Source Research Tools',
         items: [
-          'Topic modeling: topicsovertime (R) and SemanticTopics.jl (Julia)',
           'Korean morphological analysis: KiwiKorean.jl (Julia)',
-          'Korean news data: knewsr (R) and pyBigKinds (Python)',
+          'Topic modeling: topicsovertime (R) and SemanticTopics.jl (Julia)',
+          'Korean news data: pyBigKinds (Python) and knewsr (R)',
         ],
         link: { href: '/#projects', label: 'Projects →' },
       },
@@ -50,7 +50,7 @@ const COPY = {
     toggle: 'Show in English',
     lead: (
       <>
-         제 연구 분야는 <strong>전산사회과학</strong>으로, 자연어 처리와 토픽 모델링을 활용해 신문 기사와 유튜브 댓글 같은 대규모 텍스트 속 미디어 담론을 분석합니다. 특히 <strong>정치 커뮤니케이션</strong>과 <strong>미디어 재현</strong>에 관심이 많으며, 지금까지 정신질환과 사회적 낙인, 신민족주의, 공영방송에 관한 담론을 연구해 왔습니다.
+        제 연구 분야는 <strong>전산사회과학</strong>, <strong>Computational Discourse Analysis</strong>, <strong>정치 커뮤니케이션</strong>, <strong>미디어 재현</strong>입니다. 자연어 처리와 토픽 모델링을 활용해 신문 기사와 유튜브 댓글 같은 대규모 텍스트 속 미디어 담론을 분석하며, 지금까지 정신질환과 사회적 낙인, 신민족주의, 공영방송에 관한 담론을 연구해 왔습니다.
       </>
     ),
     cv: 'CV 보기',

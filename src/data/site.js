@@ -206,8 +206,9 @@ export const conferences = [
 export const projects = [
   {
     slug: 'topicsovertime',
-    group: 'oss',
+    group: 'topic-modeling',
     title: 'topicsovertime',
+    role: 'Owner',
     description: 'An R package with a C++ (Rcpp) Gibbs sampler for the Topics over Time topic model.',
     keywords: ['R', 'C++', 'Topic modeling', 'Open source'],
     summary: [
@@ -240,8 +241,9 @@ export const projects = [
   },
   {
     slug: 'semantictopics-jl',
-    group: 'oss',
+    group: 'topic-modeling',
     title: 'SemanticTopics.jl',
+    role: 'Owner',
     description: 'A pure-Julia package for topic modeling with document embeddings, following the BERTopic approach.',
     keywords: ['Julia', 'Topic modeling', 'BERTopic', 'Document embeddings', 'Open source'],
     summary: [
@@ -269,20 +271,51 @@ export const projects = [
     ],
   },
   {
+    slug: 'kiwi',
+    group: 'tokenizer',
+    title: 'Kiwi',
+    role: 'Contributor',
+    description: 'An open-source Korean morphological analyzer written in C++, created by bab2min.',
+    keywords: ['C++', 'Korean NLP', 'Morphological analysis', 'Open source'],
+    summary: [
+      'Kiwi (Korean Intelligent Word Identifier) is an open-source Korean morphological analyzer written in C++ and maintained by bab2min, designed for speed and general-purpose use. It follows the Sejong part-of-speech tag set, is trained on the Sejong and Modu corpora, and reports about 87% accuracy on web text and 94% on written text.',
+      'A lightweight built-in language model resolves ambiguous morphemes, and the library also offers sentence splitting, typo correction, and multithreading for large volumes of text. Beyond C++, it can be used from C, Python, Java, C#, and Android.',
+      'I am a contributor to the project.',
+    ],
+    summaryKo: [
+      'Kiwi(지능형 한국어 형태소 분석기)는 bab2min님이 개발·관리하는 C++ 기반 오픈소스 한국어 형태소 분석기로, 빠른 속도와 범용적인 성능을 지향합니다. 세종 품사 태그 체계를 따르고 세종계획 말뭉치와 모두의 말뭉치로 학습했으며, 공식 문서 기준으로 웹 텍스트는 약 87%, 문어 텍스트는 약 94%의 정확도를 보입니다.',
+      '자체 경량 언어 모델로 모호한 형태소를 구분하고, 문장 분리와 오타 교정, 대량의 텍스트를 빠르게 처리하는 멀티스레딩을 지원합니다. C++ 외에 C, Python, Java, C#, Android에서도 사용할 수 있습니다.',
+      '이 프로젝트에 기여자(Contributor)로 참여하고 있습니다.',
+    ],
+    links: [
+      {
+        href: 'https://kiwi.bab2min.pe.kr',
+        icon: ICON_CHROME,
+        label: 'Website',
+      },
+      {
+        href: 'https://github.com/bab2min/Kiwi',
+        icon: ICON_GITHUB,
+        label: 'GitHub',
+      },
+    ],
+  },
+  {
     slug: 'kiwikorean-jl',
-    group: 'oss',
+    group: 'tokenizer',
     title: 'KiwiKorean.jl',
+    role: 'Owner',
     description: 'A Julia package that calls the Kiwi C API directly for Korean morphological analysis.',
     keywords: ['Julia', 'Korean NLP', 'Morphological analysis', 'Open source'],
     summary: [
-      'A Julia package for Korean morphological analysis that calls the C API of Kiwi, an open-source Korean morphological analyzer, directly through ccall, so it needs no Python or Java. Installing it downloads the Kiwi binary and model automatically on Linux and macOS.',
-      'It provides tokenization, part-of-speech tagging, noun extraction, sentence splitting, and spacing correction, along with dictionary-form lemmas, character positions for every token, user dictionaries, typo correction, and unsupervised extraction of new words from a corpus. Its output feeds straight into TextAnalysis.jl for document-term matrices and TF-IDF.',
-      'Officially released in the Julia General registry (current version 0.1.0).',
+      'A Julia package for Korean morphological analysis that calls the C API of Kiwi, an open-source Korean morphological analyzer, directly through ccall, so it needs no Python or Java. The Kiwi library and model are installed automatically on Linux, macOS, Windows, and FreeBSD.',
+      'It provides tokenization, part-of-speech tagging, noun extraction, sentence splitting, and spacing correction, along with dictionary-form lemmas, character positions for every token, user dictionaries, typo correction, and unsupervised extraction of new words from a corpus. It can also analyze a text column of a DataFrame or CSV file directly, and its output feeds straight into TextAnalysis.jl for document-term matrices and TF-IDF.',
+      'Officially released in the Julia General registry (current version 0.2.0).',
     ],
     summaryKo: [
-      '오픈소스 한국어 형태소 분석기 Kiwi의 C API를 ccall로 직접 호출하는 Julia 형태소 분석 패키지로, Python이나 Java 없이 동작합니다. Linux와 macOS에서는 설치할 때 Kiwi 바이너리와 모델을 자동으로 내려받습니다.',
-      '토큰화, 품사 태깅, 명사 추출, 문장 분리, 띄어쓰기 교정을 제공하며, 기본형(lemma) 복원, 토큰별 원문 위치, 사용자 사전, 오타 교정, 코퍼스 기반 비지도 신조어 추출도 지원합니다. 결과는 TextAnalysis.jl에 바로 넣어 문서-단어 행렬과 TF-IDF를 계산할 수 있습니다.',
-      'Julia 공식 레지스트리(General)에 정식 릴리스되었습니다(현재 버전 0.1.0).',
+      '오픈소스 한국어 형태소 분석기 Kiwi의 C API를 ccall로 직접 호출하는 Julia 형태소 분석 패키지로, Python이나 Java 없이 동작합니다. Linux, macOS, Windows, FreeBSD에서 Kiwi 라이브러리와 모델이 자동으로 설치됩니다.',
+      '토큰화, 품사 태깅, 명사 추출, 문장 분리, 띄어쓰기 교정을 제공하며, 기본형(lemma) 복원, 토큰별 원문 위치, 사용자 사전, 오타 교정, 코퍼스 기반 비지도 신조어 추출도 지원합니다. DataFrame이나 CSV의 텍스트 열을 바로 분석할 수 있으며, 결과는 TextAnalysis.jl에 바로 넣어 문서-단어 행렬과 TF-IDF를 계산할 수 있습니다.',
+      'Julia 공식 레지스트리(General)에 정식 릴리스되었습니다(현재 버전 0.2.0).',
     ],
     links: [
       {
@@ -299,8 +332,9 @@ export const projects = [
   },
   {
     slug: 'pybigkinds',
-    group: 'oss',
+    group: 'news',
     title: 'pyBigKinds',
+    role: 'Owner',
     description: 'A Python package for analyzing BigKinds news exports.',
     keywords: ['Python', 'Text mining', 'BigKinds', 'Streamlit', 'Open source'],
     summary: [
@@ -328,8 +362,9 @@ export const projects = [
   },
     {
     slug: 'knewsr',
-    group: 'oss',
+    group: 'news',
     title: 'knewsr',
+    role: 'Owner',
     description: 'An R package that collects, preprocesses, and text-mines Korean news from files, APIs, and RSS feeds.',
     keywords: ['R', 'Text mining', 'Korean news', 'Open source'],
     summary: [
