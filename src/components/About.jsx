@@ -112,7 +112,7 @@ function About() {
               {t.cv}
             </TabLink>
             <a
-              href="https://sorrychoe.github.io/blog/"
+              href="https://blog.sorrychoe.com/"
               target="_blank"
               rel="noopener noreferrer"
               className={styles.secondary}
