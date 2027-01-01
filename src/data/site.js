@@ -249,20 +249,19 @@ export const projects = [
     summary: [
       'A topic-modeling package written in pure Julia. Following BERTopic (Grootendorst, 2022), it reduces document embeddings with UMAP, clusters them with HDBSCAN or k-means, and describes each cluster by its c-TF-IDF words. Users supply the words and embeddings, so any tokenizer and embedding model works, including KiwiKorean.jl for Korean text.',
       'It also merges similar topics, reassigns outliers, finds representative documents, and tracks topics over time. Given the same embeddings and words, its results are about the same as Python’s BERTopic on 20 Newsgroups (18,846 posts) in cluster purity, topic coherence, and topic diversity.',
-      'Submitted to the Julia General registry and awaiting merge.',
+      'Officially released in the Julia General registry (current version 0.1.1).',
     ],
     summaryKo: [
       '순수 Julia로 구현한 문서 임베딩 기반 토픽 모델링 패키지입니다. BERTopic(Grootendorst, 2022)의 방식을 따라 UMAP으로 임베딩 차원을 줄이고, HDBSCAN 또는 k-means로 군집화한 뒤, c-TF-IDF로 각 군집의 주요 단어를 뽑습니다. 단어와 임베딩을 사용자가 직접 넣는 구조라 어떤 토크나이저와 임베딩 모델이든 쓸 수 있으며, 한국어에는 KiwiKorean.jl을 함께 사용할 수 있습니다.',
       '비슷한 토픽 병합, 이상치 재배정, 대표 문서 추출, 시간에 따른 토픽 추이 분석도 지원합니다. 같은 임베딩과 단어를 넣어 20 Newsgroups(18,846건)로 비교한 결과, 군집 순도, 토픽 일관성, 토픽 다양성이 Python BERTopic과 비슷한 수준이었습니다.',
-      'Julia 공식 레지스트리(General)에 등록을 신청해 병합을 기다리고 있습니다.',
+      'Julia 공식 레지스트리(General)에 정식 릴리스되었습니다(현재 버전 0.1.1).',
     ],
     links: [
-      // TODO: uncomment once registered.
-      // {
-      //   href: 'https://platform.juliahub.com/ui/Packages/General/SemanticTopics',
-      //   icon: 'https://cdn.simpleicons.org/julia/FFFFFF',
-      //   label: 'JuliaHub',
-      // },
+      {
+        href: 'https://platform.juliahub.com/ui/Packages/General/SemanticTopics',
+        icon: 'https://cdn.simpleicons.org/julia/FFFFFF',
+        label: 'JuliaHub',
+      },
       {
         href: 'https://github.com/sorrychoe/SemanticTopics.jl',
         icon: ICON_GITHUB,
@@ -336,16 +335,16 @@ export const projects = [
     title: 'pyBigKinds',
     role: 'Owner',
     description: 'A Python package for analyzing BigKinds news exports.',
-    keywords: ['Python', 'Text mining', 'BigKinds', 'Streamlit', 'Open source'],
+    keywords: ['Python', 'Text mining', 'BigKinds', 'Dash', 'Open source'],
     summary: [
-      'An open-source Python toolkit for analyzing exports from BigKinds — the Korea Press Foundation’s news database. Version 2.0 adds a no-code web app built on Streamlit: upload BigKinds Excel files and get outlet-level article counts, keyword frequencies and word clouds, TF-IDF, clustering and dimensionality reduction, and LDA and association rules, with every table downloadable as CSV and every chart as PNG.',
-      'BigKinds exports at most 20,000 articles at a time, so read_bigkinds() merges files downloaded over separate periods and removes duplicate articles. The same analyses remain available as low-code Python functions such as press_counter() and keywords_wordcloud(). Heavier dependencies moved into optional extras ([ml], [app]); v1 code runs unchanged except that lda() and association() now need the [ml] extra.',
-      'Officially released on PyPI (current version 2.0.0).',
+      'An open-source Python toolkit for analyzing exports from BigKinds — the Korea Press Foundation’s news database. It includes a no-code web app built with Dash: upload BigKinds Excel files and get outlet-level article counts, keyword frequencies and word clouds, TF-IDF, and clustering and dimensionality reduction, with every table downloadable as CSV and every chart as PNG.',
+      'BigKinds exports at most 20,000 articles at a time, so read_bigkinds() merges files downloaded over separate periods and removes duplicate articles. The same analyses remain available as low-code Python functions such as press_counter() and keywords_wordcloud(). TF-IDF can also be computed as a sparse matrix, which cuts memory use on large datasets.',
+      'Officially released on PyPI (current version 2.1.0).',
     ],
     summaryKo: [
-      '한국언론진흥재단의 뉴스 데이터베이스 BigKinds에서 내려받은 데이터를 분석하는 오픈소스 Python 툴킷입니다. 2.0 버전에서 Streamlit 기반 No-Code 웹 앱을 추가했습니다. BigKinds 엑셀 파일을 올리면 언론사별 기사 수, 키워드 빈도와 워드클라우드, TF-IDF, 군집·차원축소, LDA·연관규칙 분석을 제공하며, 모든 표는 CSV로, 그림은 PNG로 내려받을 수 있습니다.',
-      'BigKinds는 한 번에 20,000건까지만 내보낼 수 있어, read_bigkinds()가 기간을 나눠 받은 여러 파일을 하나로 합치고 중복 기사를 제거합니다. 같은 분석을 press_counter(), keywords_wordcloud() 같은 로우코드 Python 함수로도 쓸 수 있습니다. 무거운 의존성은 선택 설치([ml], [app])로 분리했으며, lda()와 association()에 [ml]이 필요해진 것 외에는 v1 코드가 그대로 동작합니다.',
-      'PyPI에 정식 릴리스되었습니다(현재 버전 2.0.0).',
+      '한국언론진흥재단의 뉴스 데이터베이스 BigKinds에서 내려받은 데이터를 분석하는 오픈소스 Python 툴킷입니다. Dash 기반 No-Code 웹 앱을 함께 제공합니다. BigKinds 엑셀 파일을 올리면 언론사별 기사 수, 키워드 빈도와 워드클라우드, TF-IDF, 군집·차원축소 분석 결과를 볼 수 있으며, 모든 표는 CSV로, 그림은 PNG로 내려받을 수 있습니다.',
+      'BigKinds는 한 번에 20,000건까지만 내보낼 수 있어, read_bigkinds()가 기간을 나눠 받은 여러 파일을 하나로 합치고 중복 기사를 제거합니다. 같은 분석을 press_counter(), keywords_wordcloud() 같은 로우코드 Python 함수로도 쓸 수 있습니다. TF-IDF를 희소 행렬로도 계산할 수 있어 대용량 데이터에서 메모리 사용을 줄여 줍니다.',
+      'PyPI에 정식 릴리스되었습니다(현재 버전 2.1.0).',
     ],
     links: [
       {
